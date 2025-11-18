@@ -1,0 +1,11 @@
+=== Centralized Evaluation ===
+Accuracy:  0.9308
+Precision: 0.9309
+Recall:    0.9308
+F1-score:  0.9307
+
+=== Federated Evaluation ===
+Accuracy:  0.9472
+Precision: 0.9472
+Recall:    0.9472
+F1-score:  0.9471
