@@ -1,3 +1,4 @@
+# LSTM-based Federated Learning on UNSW-NB15 Dataset
 import os
 import numpy as np
 import pickle
@@ -5,7 +6,7 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 
 from sklearn.preprocessing import LabelEncoder
-from sklearn.metrics import accuracy_score, precision_score, recall_score, f1_score, confusion_matrix
+fraom sklearn.metrics import accuracy_score, precision_score, recall_score, f1_score, confusion_matrix
 
 import tensorflow as tf
 from tensorflow.keras.utils import to_categorical
